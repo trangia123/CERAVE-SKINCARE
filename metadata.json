@@ -1,0 +1,6 @@
+{
+  "name": "CERAVE SKINCARE",
+  "description": "Khám phá các sản phẩm CeraVe với ceramide thiết yếu cho chu trình chăm sóc da mỗi ngày.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
